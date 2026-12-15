@@ -329,7 +329,8 @@ NamedEnum(EventType, uint8_t,
 			heater_fault,
 			driver_error, filament_error, driver_stall, driver_warning,
 			mcu_temperature_warning, overvoltage, undervoltage,
-			board_temperature_warning, board_over_temperature);
+			board_temperature_warning, board_over_temperature,
+			tacho_error);
 
 // Type of heater fault
 enum class HeaterFaultType : uint8_t
